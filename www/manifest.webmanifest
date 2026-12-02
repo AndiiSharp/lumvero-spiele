@@ -168,12 +168,12 @@
       "icons": [{ "src": "games/peg/icon-192.png", "sizes": "192x192", "type": "image/png" }]
     },
     {
-      "name": "Reversi",
+      "name": "Wendesteine",
       "name_localized": {
-        "fa": { "value": "ریورسی", "lang": "fa", "dir": "rtl" },
+        "fa": { "value": "مهره‌برگردان", "lang": "fa", "dir": "rtl" },
         "zh-Hans": { "value": "黑白棋", "lang": "zh-Hans", "dir": "ltr" },
-        "de": { "value": "Reversi", "lang": "de", "dir": "ltr" },
-        "es": { "value": "Reversi", "lang": "es", "dir": "ltr" }
+        "de": { "value": "Wendesteine", "lang": "de", "dir": "ltr" },
+        "es": { "value": "Wendesteine", "lang": "es", "dir": "ltr" }
       },
       "url": "games/reversi/index.html?from=shortcut",
       "icons": [{ "src": "games/reversi/icon-192.png", "sizes": "192x192", "type": "image/png" }]

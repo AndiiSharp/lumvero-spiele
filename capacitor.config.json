@@ -14,7 +14,7 @@
   "ios": {
     "contentInset": "never",
     "backgroundColor": "#0A0C18",
-    "scrollEnabled": false,
+    "scrollEnabled": true,
     "webContentsDebuggingEnabled": false
   }
 }

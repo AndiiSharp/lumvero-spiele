@@ -278,15 +278,15 @@
       "people": 2,
       "link": true,
       "name": {
-        "fa": "ریورسی",
-        "en": "Reversi",
-        "pl": "Reversi",
-        "fr": "Reversi",
-        "ar": "ريفرسي",
-        "hi": "रिवर्सी",
+        "fa": "مهره‌برگردان",
+        "en": "Flip Stones",
+        "pl": "Odwracanki",
+        "fr": "Retourne-pions",
+        "ar": "قلب الأقراص",
+        "hi": "पलट गोटी",
         "zh": "黑白棋",
-        "de": "Reversi",
-        "es": "Reversi"
+        "de": "Wendesteine",
+        "es": "Volteafichas"
       },
       "summary": {
         "fa": "مهره‌های حریف را محاصره کن و برگردان. دونفره یا مقابل هوش مصنوعی.",
